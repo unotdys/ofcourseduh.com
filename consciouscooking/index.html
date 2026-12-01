@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conscious Cooking · Chef Joni Cushman, Los Angeles</title>
+<meta name="description" content="Conscious Cooking: Chef Joni Cushman creates nutrient dense, whole food meals in Los Angeles for any dietary need. Book a free 15 minute consultation.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://consciouscooking.net/">
+<meta property="og:title" content="Conscious Cooking · EAT well. LIVE well. LOVE well.">
+<meta property="og:description" content="Health supportive private chef in Los Angeles. Free 15 minute consultation.">
+<meta property="og:image" content="img/hero-1600.webp">
+<meta name="theme-color" content="#3f6b35">
+<link rel="icon" href="img/icon-32.png" sizes="32x32">
+<link rel="icon" href="img/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Raleway:wght@400;500;600;700&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fffdfa;--paper:#f6f1e8;--ink:#2f3235;--muted:#5d6266;--sage:#83b973;--leaf:#3f6b35;--leaf-2:#2f5428;--rose:#e369af;--rose-ink:#a8326f;--line:#e6dfd3;--radius:18px;--max:1160px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.7 Raleway,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--leaf)}
+h1,h2,h3{font-family:"Tenor Sans",Georgia,serif;font-weight:400;line-height:1.15;letter-spacing:.01em;margin:0 0 .5em}
+h2{font-size:clamp(30px,4.2vw,46px)}
+h3{font-size:23px}
+p{margin:0 0 1em}
+.wrap{width:min(var(--max),100% - 32px);margin-inline:auto}
+.eyebrow{font:600 13px/1 Raleway,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--leaf);margin:0 0 14px}
+.script{font-family:Caveat,cursive;color:var(--rose-ink);font-size:1.35em;line-height:1}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:8px 12px;border-radius:8px;z-index:100}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:6px}
+/* header */
+.top{position:sticky;top:0;z-index:50;background:rgba(255,253,250,.88);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
+.top.scrolled{border-color:var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:"Tenor Sans",serif;font-size:21px;margin-right:auto}
+.brand img{width:36px;height:36px;border-radius:10px}
+.nav{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.nav a{text-decoration:none;color:var(--ink);font-weight:500;font-size:15px}
+.nav a:hover{color:var(--leaf)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 24px;border-radius:999px;font:600 15px/1.2 Raleway,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s,color .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--leaf);color:#fff}
+.btn-primary:hover{background:var(--leaf-2)}
+.btn-ghost{border-color:var(--leaf);color:var(--leaf);background:transparent}
+.btn-ghost:hover{background:var(--leaf);color:#fff}
+.top .btn{min-height:42px;padding:8px 18px}
+.menu-btn{display:none;background:none;border:0;padding:10px;margin-right:-10px;cursor:pointer}
+.menu-btn span{display:block;width:24px;height:2px;background:var(--ink);margin:5px 0;transition:transform .2s,opacity .2s}
+@media (max-width:900px){
+  .nav,.top .btn{display:none}
+  .menu-btn{display:block}
+  .top.open .nav{display:flex;flex-direction:column;gap:0;position:absolute;left:0;right:0;top:72px;background:var(--cream);border-bottom:1px solid var(--line);padding:8px 16px 20px}
+  .top.open .nav a{display:block;padding:14px 4px;font-size:18px;border-bottom:1px solid var(--line)}
+  .top.open .nav li:last-child a{border:0;color:var(--leaf);font-weight:700}
+  .top.open .menu-btn span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .top.open .menu-btn span:nth-child(2){opacity:0}
+  .top.open .menu-btn span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+}
+@media (min-width:901px){.nav .mobile-only{display:none}}
+/* hero */
+.hero{padding:clamp(28px,5vw,64px) 0 clamp(48px,7vw,96px)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(40px,6.4vw,78px);margin-bottom:.35em}
+.hero h1 em{font-style:normal;color:var(--leaf)}
+.lead{font-size:clamp(18px,1.6vw,21px);color:var(--muted);max-width:34em}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-media{position:relative}
+.hero-media img{border-radius:28px;aspect-ratio:4/5;object-fit:cover;width:100%;box-shadow:0 30px 60px -30px rgba(47,84,40,.45)}
+.badge{position:absolute;left:-18px;bottom:28px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 12px 30px -12px rgba(0,0,0,.25);display:flex;gap:12px;align-items:center;max-width:250px;font-size:14px;line-height:1.35}
+.badge strong{display:block;font-size:15px}
+.badge .dot{flex:none;width:40px;height:40px;border-radius:50%;background:var(--sage);display:grid;place-items:center}
+.badge svg{width:20px;height:20px;fill:none;stroke:#fff;stroke-width:2}
+@media (max-width:820px){.hero .wrap{grid-template-columns:1fr}.hero-media{order:-1}.hero-media img{aspect-ratio:4/3}.badge{left:12px;bottom:-22px}}
+/* pillars */
+.pillars{background:var(--paper);padding:clamp(40px,6vw,64px) 0}
+.pillars ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.pillars li{display:flex;gap:16px;align-items:flex-start}
+.pillars .ic{flex:none;width:48px;height:48px;border-radius:14px;background:#fff;display:grid;place-items:center}
+.pillars svg{width:24px;height:24px;fill:none;stroke:var(--leaf);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.pillars h3{font-size:20px;margin-bottom:4px}
+.pillars p{margin:0;color:var(--muted);font-size:16px}
+@media (max-width:820px){.pillars ul{grid-template-columns:1fr}}
+/* sections */
+section{padding:clamp(64px,9vw,120px) 0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,80px);align-items:center}
+.split.rev .media{order:2}
+.media img{border-radius:var(--radius);width:100%;object-fit:cover}
+@media (max-width:820px){.split{grid-template-columns:1fr}.split.rev .media{order:0}}
+.creds{display:flex;gap:28px;align-items:center;flex-wrap:wrap;margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.creds img{height:46px;width:auto}
+/* services */
+#services{background:linear-gradient(180deg,var(--cream),var(--paper))}
+.sec-head{max-width:720px;margin-bottom:44px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card .body{padding:26px 28px 30px}
+.card .tag{display:inline-block;font:600 12px/1 Raleway,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--rose-ink);margin-bottom:10px}
+.card p{color:var(--muted)}
+.card p:last-child{margin:0}
+@media (max-width:820px){.cards{grid-template-columns:1fr}}
+.others{margin-top:44px;background:var(--leaf);color:#fff;border-radius:24px;padding:clamp(28px,4vw,44px);display:grid;grid-template-columns:1fr 1.6fr;gap:28px;align-items:center}
+.others h3{margin:0 0 6px;font-size:28px}
+.others p{margin:0;opacity:.9}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.chips li{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:8px 16px;font-weight:500;font-size:15px}
+.gift{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:20px;padding:22px 28px;border:1.5px dashed var(--rose);border-radius:20px;background:#fff}
+.gift p{margin:0;font-family:"Tenor Sans",serif;font-size:21px}
+@media (max-width:820px){.others{grid-template-columns:1fr}}
+/* sustainability */
+.pair{display:grid;gap:22px;margin-top:8px}
+.pair article{padding:22px 24px;border-left:3px solid var(--sage);background:var(--paper);border-radius:0 16px 16px 0}
+.pair h3{font-size:21px;margin-bottom:6px}
+.pair p{margin:0 0 .5em;color:var(--muted)}
+.pair p:last-child{margin:0}
+/* quotes */
+#kind-words{background:var(--paper)}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.quote{margin:0;background:#fff;border-radius:22px;padding:30px;display:flex;flex-direction:column;justify-content:space-between;gap:20px;border:1px solid var(--line)}
+.quote blockquote{margin:0;font-family:"Tenor Sans",serif;font-size:20px;line-height:1.5}
+.quote figcaption strong{display:block}
+.quote figcaption span{color:var(--muted);font-size:14px}
+@media (max-width:900px){.quotes{grid-template-columns:1fr}}
+/* gallery */
+.grid{list-style:none;margin:0;padding:0;columns:4 230px;column-gap:14px}
+.grid li{break-inside:avoid;margin-bottom:14px}
+.grid .g{display:block;width:100%;padding:0;border:0;background:var(--paper);border-radius:14px;overflow:hidden;cursor:zoom-in}
+.grid .g img{width:100%;transition:transform .4s}
+.grid .g:hover img{transform:scale(1.04)}
+.more{text-align:center;margin-top:28px}
+dialog{border:0;padding:0;background:transparent;max-width:min(1100px,94vw);max-height:92vh}
+dialog::backdrop{background:rgba(20,22,20,.86)}
+dialog img{max-height:86vh;width:auto;margin:auto;border-radius:12px}
+dialog form{text-align:right}
+dialog button{background:#fff;border:0;border-radius:999px;padding:10px 18px;margin-bottom:10px;font:600 15px Raleway,sans-serif;cursor:pointer}
+/* contact */
+#contact .split{align-items:stretch}
+.contact-card{background:var(--leaf);color:#fff;border-radius:26px;padding:clamp(28px,5vw,52px)}
+.contact-card h2{color:#fff}
+.contact-card .eyebrow{color:#cfe6c6}
+.contact-list{list-style:none;margin:28px 0;padding:0;display:grid;gap:14px}
+.contact-list a,.contact-list span{display:flex;align-items:center;gap:14px;color:#fff;text-decoration:none;font-size:18px;word-break:break-word}
+.contact-list a:hover{text-decoration:underline}
+.contact-list svg,.socials svg{flex:none;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.contact-card .btn-primary{background:#fff;color:var(--leaf-2)}
+.contact-card .btn-primary:hover{background:var(--paper)}
+.socials{display:flex;gap:12px;margin-top:22px}
+.socials a{width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);display:grid;place-items:center;color:#fff}
+.socials a:hover{background:rgba(255,255,255,.15)}
+#contact .media img{height:100%;min-height:340px}
+/* footer */
+footer{padding:40px 0 56px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer .tag{font-family:"Tenor Sans",serif;color:var(--ink)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.btn,.grid .g img{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#main"><img src="img/icon-192.png" alt="" width="36" height="36">Conscious Cooking</a>
+    <nav aria-label="Main"><ul class="nav" id="nav">
+      <li><a href="#about">About Joni</a></li>
+      <li><a href="#services">Chef Services</a></li>
+      <li><a href="#sustainability">Sustainability</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li class="mobile-only"><a href="mailto:consciouscookingjoni@gmail.com?subject=Free%20consultation%20request">Book a free consultation</a></li>
+    </ul></nav>
+    <a class="btn btn-primary" href="#contact">Free consultation</a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Private Chef · Los Angeles</p>
+      <h1 id="hero-title">EAT <em>well.</em><br>LIVE <em>well.</em><br>LOVE <em>well.</em></h1>
+      <p class="lead">Conscious Cooking specializes in nutrient dense, whole food cuisine, and can meet any dietary requirements. Chef Joni uses the highest quality, organic ingredients to create delicious meals that nourish the body, mind and soul.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="mailto:consciouscookingjoni@gmail.com?subject=Free%20consultation%20request">Book a free 15 min consultation</a>
+        <a class="btn btn-ghost" href="#services">See chef services</a>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img class="" src="img/hero-800.webp" srcset="img/hero-800.webp 800w, img/hero-1600.webp 1600w" sizes="(max-width:820px) 100vw, 520px" width="1600" height="2268" alt="Colorful fresh vegetables laid out on burlap: carrots, squash, onions, okra, eggplant, radishes and greens" fetchpriority="high">
+      <div class="badge"><span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21c0-9 5-15 16-16-1 11-7 16-16 16Zm0 0 8-8"/></svg></span><span><strong>Local &amp; organic</strong>Sourced from farmers Joni knows</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="pillars">
+  <ul class="wrap">
+    <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg></span><div><h3>Food is medicine</h3><p>Health supportive meals for dis-ease prevention, or for making the switch to a healthier lifestyle.</p></div></li>
+    <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21c0-9 5-15 16-16-1 11-7 16-16 16Zm0 0 8-8"/></svg></span><div><h3>Any dietary need</h3><p>Customized menus for plant based, keto, grain free, paleo and healing diets.</p></div></li>
+    <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z"/></svg></span><div><h3>Free 15 min consultation</h3><p>Start with a call about your nutritional, scheduling and budgeting needs.</p></div></li>
+  </ul>
+</div>
+
+<section id="about" aria-labelledby="about-title">
+  <div class="wrap split">
+    <div class="media reveal"><img class="" src="img/joni-market-800.webp" srcset="img/joni-market-800.webp 800w, img/joni-market-1600.webp 1600w" sizes="(max-width:820px) 100vw, 540px" width="1600" height="893" alt="Chef Joni at a farmers market holding a head of lettuce" loading="lazy" decoding="async"></div>
+    <div class="reveal">
+      <p class="eyebrow">About Joni</p>
+      <h2 id="about-title">A whole foods chef who cooks to help you <span class="script">thrive</span></h2>
+      <p>Joni is a whole foods chef who creates nutrient dense meals with health and healing as a primary goal, to help you THRIVE.</p>
+      <p>As a graduate of the distinguished Natural Gourmet Institute in New York City, Joni combines her culinary arts skills with a wealth of knowledge on nutrition, real ingredients and the “food is medicine” concept.</p>
+      <p>Her meals are designed to support holistic health and wellness. Joni believes that within food is energy. Each element of her cooking, from the source of the ingredients to the creation of the dish, is done consciously with love.</p>
+      <a class="btn btn-ghost" href="mailto:consciouscookingjoni@gmail.com?subject=Free%20consultation%20request">Schedule a free consultation</a>
+      <div class="creds" aria-label="Training and memberships">
+        <img src="img/ngi.png" width="275" height="87" alt="Natural Gourmet Institute for Health and Culinary Arts" loading="lazy">
+        <img src="img/slowfood.png" width="287" height="148" alt="Slow Food member" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" aria-labelledby="services-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Chef Services</p>
+      <h2 id="services-title">Health supportive chef, in your home or delivered</h2>
+      <p class="lead">An excellent option for individuals and families wanting to eat better, save time, address health issues and improve their quality of life.</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <img class="" src="img/svc-meals-800.webp" srcset="img/svc-meals-800.webp 800w, img/svc-meals-1600.webp 1600w" sizes="(max-width:820px) 100vw, 560px" width="1600" height="1200" alt="Mason jars of homemade nut milks and seeds on a kitchen counter" loading="lazy" decoding="async">
+        <div class="body"><span class="tag">Weekly meals</span><h3>Nourishing seasonal meals</h3>
+        <p>Using local, organic, whole foods, Joni will create nourishing seasonal meals. Customized menus and recipes are created to meet all of your dietary needs and preferences.</p>
+        <p>Meals are packed and stored in glass containers for your convenience to eat throughout the week. Shopping and kitchen clean up are included. Meals can be prepared at your house or at Conscious Cooking and delivered right to your fridge!</p></div>
+      </article>
+      <article class="card reveal">
+        <img class="" src="img/svc-served-800.webp" srcset="img/svc-served-800.webp 800w, img/svc-served-1600.webp 1371w" sizes="(max-width:820px) 100vw, 560px" width="1371" height="1829" alt="An outdoor dinner table set with wine glasses, candles and plates" loading="lazy" decoding="async">
+        <div class="body"><span class="tag">Served at home</span><h3>At your beautifully set table</h3>
+        <p>Have the meals prepared in your kitchen and served by Joni at your beautifully set table. Joni will take care of all the details. Breakfast and snack options can be left for you to enjoy the following day.</p></div>
+      </article>
+      <article class="card reveal">
+        <img class="" src="img/svc-broth-800.webp" srcset="img/svc-broth-800.webp 800w, img/svc-broth-1600.webp 1600w" sizes="(max-width:820px) 100vw, 560px" width="1600" height="2133" alt="Shiitake mushrooms and parsley simmering for a healing broth" loading="lazy" decoding="async">
+        <div class="body"><span class="tag">Nutrition</span><h3>Nutritional counseling</h3>
+        <p>Support with menopause, balancing hormones, weight loss, health concerns, and healing support from chemotherapy or surgery.</p></div>
+      </article>
+      <article class="card reveal">
+        <img class="" src="img/svc-salad-800.webp" srcset="img/svc-salad-800.webp 800w, img/svc-salad-1600.webp 1600w" sizes="(max-width:820px) 100vw, 560px" width="1600" height="2133" alt="A salad of tomatoes, red onion, walnuts, olives, grapes and greens in a blue bowl" loading="lazy" decoding="async">
+        <div class="body"><span class="tag">Specialty diets</span><h3>Make the switch, feel amazing</h3>
+        <p>Transitioning to a specialty diet such as plant based, keto, grain free or paleo? Joni can help you make the transition and teach you ways to feel amazing while still aligning with your needs.</p></div>
+      </article>
+    </div>
+    <div class="others reveal">
+      <div><h3>Other services</h3><p>Ask Joni about any of these.</p></div>
+      <ul class="chips"><li>Post Partum Chef</li><li>Baby Food</li><li>Pet Food</li><li>Dinner Parties</li><li>Pantry Makeover</li><li>Private Cooking Classes</li><li>Cleanses</li><li>Detoxes</li><li>Intermittent Fasting</li></ul>
+    </div>
+    <div class="gift reveal"><p>Gift certificates available.</p><a class="btn btn-primary" href="mailto:consciouscookingjoni@gmail.com?subject=Gift%20certificate">Ask about a gift certificate</a></div>
+  </div>
+</section>
+
+<section id="sustainability" aria-labelledby="sus-title">
+  <div class="wrap split rev">
+    <div class="media reveal"><img class="" src="img/tomatoes-800.webp" srcset="img/tomatoes-800.webp 800w, img/tomatoes-1600.webp 1600w" sizes="(max-width:820px) 100vw, 540px" width="1600" height="1066" alt="Hands holding ripe red tomatoes on the vine" loading="lazy" decoding="async"></div>
+    <div class="reveal">
+      <p class="eyebrow">Sustainability</p>
+      <h2 id="sus-title">Cooking that cares for the earth</h2>
+      <div class="pair">
+        <article><h3>Know your farmers</h3>
+          <p>Joni works directly with local farmers to use fresh ingredients that are always cultivated with integrity for the earth and consumers.</p>
+          <p>She is also a member of <a href="http://www.slowfoodportland.com/" rel="noopener">Slow Food</a>, an organization that believes every individual has a right to Good, Clean, and Fair food in their daily life.</p></article>
+        <article><h3>Earth conscious</h3>
+          <p>Conscious Cooking values living with the earth and making the smallest carbon footprint possible. Ingredients are purchased in a way that creates the least amount of waste, and whatever remains is composted or recycled.</p>
+          <p>Joni walks to the store and farmer’s market whenever she can!</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kind-words" aria-labelledby="kw-title">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">What people are saying</p><h2 id="kw-title">Kind words</h2></div>
+    <div class="quotes reveal"><figure class="quote"><blockquote>“Extraordinary, Diligent, Creative, Loving.”</blockquote><figcaption><strong>Donna Smalldon</strong><span>MBA, CFP, CDFA, Mediator, Owner of Applied Divorce Solutions</span></figcaption></figure>
+<figure class="quote"><blockquote>“Joni is a lively and spirited soul. Her love of food and people clearly shines through her culinary endeavors.”</blockquote><figcaption><strong>Andrea Nakayama</strong><span>Functional Nutritionist</span></figcaption></figure>
+<figure class="quote"><blockquote>“We have nothing but the highest recommendation to give Joni. She is easy to work with, very knowledgeable about special, healing diets, and very dedicated to her craft.”</blockquote><figcaption><strong>Lisa Handley</strong><span>Client, Portland, OR</span></figcaption></figure></div>
+  </div>
+</section>
+
+<section id="gallery" aria-labelledby="gal-title">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">Gallery</p><h2 id="gal-title">Food is <span class="script">love</span></h2>
+      <p class="lead">A taste of Joni’s kitchen. Follow along on <a href="https://www.instagram.com/conscious.cooking.joni/" rel="noopener">Instagram</a> for more.</p></div>
+    <ul class="grid">
+      <li><button class="g" data-full="img/g01-1400.webp" aria-label="Enlarge photo: A bunch of fresh green asparagus spears tied together with natural fiber string, ready for cooking or sale"><img src="img/g01-600.webp" width="250" height="250" alt="A bunch of fresh green asparagus spears tied together with natural fiber string, ready for cooking or sale" loading="lazy" decoding="async"></button></li><li><button class="g" data-full="img/g02-1400.webp" aria-label="Enlarge photo: A beautifully arranged charcuterie board featuring sliced salami, prosciutto, pickles, olives, peppers, cheese, and decorative flowers on a slate platter"><img src="img/g02-600.webp" width="600" height="600" alt="A beautifully arranged charcuterie board featuring sliced salami, prosciutto, pickles, olives, peppers, cheese, and decorative flowers on a slate platter" loading="lazy" decoding="async"></button></li><li><button class="g" data-full="img/g03-1400.webp" aria-label="Enlarge photo: A glass of fresh orange juice with a frothy top sits on a wooden table"><img src="img/g03-600.webp" width="600" height="600" alt="A glass of fresh orange juice with a frothy top sits on a wooden table" loading="lazy" decoding="async"></button></li><li><button class="g" data-full="img/g04-1400.webp" aria-label="Enlarge photo: A plate of golden-brown crispy tofu cubes coated in crunchy nuts and drizzled with honey glaze, labeled “Hot Honey Tofu.”"><img src="img/g04-600.webp" width="600" height="747" alt="A plate of golden-brown crispy tofu cubes coated in crunchy nuts and drizzled with honey glaze, labeled “Hot Honey Tofu.”" loading="lazy" decoding="async"></button></li><li><button class="g" data-full="img/g05-1400.webp" aria-label="Enlarge photo: A bundle of fresh herbs and greens"><img src="img/g05-600.webp" width="600" height="800" alt="A bundle of fresh herbs and greens" loading="lazy" decoding="async"></button></li><li><button class="g" data-full="img/g06-1400.webp" aria-label="Enlarge photo: A colorful salad in a rustic bowl featuring purple cabbage, quinoa, walnuts, spinach, and sweet potato"><img src="img/g06-600.webp" width="600" height="750" alt="A colorful salad in a rustic bowl featuring purple cabbage, quinoa, walnuts, spinach, and sweet potato" loading="lazy" decoding="async"></button></li><li><button class="g" data-full="img/g07-1400.webp" aria-label="Enlarge photo: Photo showing two slices of watermelon on a cutting board with the text &quot;Salads and Gazpacho&quot; above and &quot;@conscious.cooking.joni&quot; below"><img src="img/g07-600.webp" width="600" height="1066" alt="Photo showing two slices of watermelon on a cutting board with the text &quot;Salads and Gazpacho&quot; above and &quot;@conscious.cooking.joni&quot; below" loading="lazy" decoding="async"></button></li><li><button class="g" data-full="img/g08-1400.webp" aria-label="Enlarge photo: A sliced pizza with pesto sauce, melted cheese, and whole pitted kalamata olives on top"><img src="img/g08-600.webp" width="600" height="800" alt="A sliced pizza with pesto sauce, melted cheese, and whole pitted kalamata olives on top" loading="lazy" decoding="async"></button></li><li><button class="g" data-full="img/g09-1400.webp" aria-label="Enlarge photo: A glass bowl of vibrant green smoothie topped with a swirl of yogurt and fresh mint leaves, served on a wooden cutting board"><img src="img/g09-600.webp" width="600" height="750" alt="A glass bowl of vibrant green smoothie topped with a swirl of yogurt and fresh mint leaves, served on a wooden cutting board" loading="lazy" decoding="async"></button></li><li><button class="g" data-full="img/g10-1400.webp" aria-label="Enlarge photo: This photo shows a collection of fresh fruits and vegetables arranged on wooden shelves in a rustic kitchen setting, including avocados, tomatoes, mangoes, apples, red potatoes, garlic, peppers, and pumpkins"><img src="img/g10-600.webp" width="600" height="450" alt="This photo shows a collection of fresh fruits and vegetables arranged on wooden shelves in a rustic kitchen setting, including avocados, tomatoes, mangoes, apples, red potatoes, garlic, peppers, and pumpkins" loading="lazy" decoding="async"></button></li><li><button class="g" data-full="img/g11-1400.webp" aria-label="Enlarge photo: A meal-prepped table with stacked containers of salads, sauces, and jars in natural sunlight"><img src="img/g11-600.webp" width="600" height="600" alt="A meal-prepped table with stacked containers of salads, sauces, and jars in natural sunlight" loading="lazy" decoding="async"></button></li><li><button class="g" data-full="img/g12-1400.webp" aria-label="Enlarge photo: Sliced cantaloupe melon with fresh basil leaves in a white square bowl on a wooden surface"><img src="img/g12-600.webp" width="600" height="600" alt="Sliced cantaloupe melon with fresh basil leaves in a white square bowl on a wooden surface" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g13-1400.webp" aria-label="Enlarge photo: Two seasoned roasted cauliflower steaks in a glass baking dish with caramelized spices"><img src="img/g13-600.webp" width="600" height="748" alt="Two seasoned roasted cauliflower steaks in a glass baking dish with caramelized spices" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g14-1400.webp" aria-label="Enlarge photo: A close-up of a bowl of creamy green spinach dip with a fork resting inside, served on a wooden table"><img src="img/g14-600.webp" width="600" height="800" alt="A close-up of a bowl of creamy green spinach dip with a fork resting inside, served on a wooden table" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g15-1400.webp" aria-label="Enlarge photo: A black bowl filled with fresh purple grapes, accompanied by small bowls of raspberries and nuts in the background on a wooden table"><img src="img/g15-600.webp" width="600" height="800" alt="A black bowl filled with fresh purple grapes, accompanied by small bowls of raspberries and nuts in the background on a wooden table" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g16-1400.webp" aria-label="Enlarge photo: A plate of stir-fried green beans topped with crispy minced garlic"><img src="img/g16-600.webp" width="600" height="750" alt="A plate of stir-fried green beans topped with crispy minced garlic" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g17-1400.webp" aria-label="Enlarge photo: A vibrant red cabbage salad with shredded chicken, diced tomatoes, onions, and fresh cilantro being tossed in a metal bowl"><img src="img/g17-600.webp" width="600" height="750" alt="A vibrant red cabbage salad with shredded chicken, diced tomatoes, onions, and fresh cilantro being tossed in a metal bowl" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g18-1400.webp" aria-label="Enlarge photo: A table set for two with white bowls, chopsticks, spoons, placemats, and a side of fresh greens and lemons ready to eat"><img src="img/g18-600.webp" width="600" height="800" alt="A table set for two with white bowls, chopsticks, spoons, placemats, and a side of fresh greens and lemons ready to eat" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g19-1400.webp" aria-label="Enlarge photo: A wooden cart displays fresh produce: three avocados in a brown bowl, red heirloom tomatoes in a ceramic bowl, green apples and nectarines in a white bowl, with a mint-patterned tea pot and wooden cabinet in the background"><img src="img/g19-600.webp" width="600" height="450" alt="A wooden cart displays fresh produce: three avocados in a brown bowl, red heirloom tomatoes in a ceramic bowl, green apples and nectarines in a white bowl, with a mint-patterned tea pot and wooden cabinet in the background" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g20-1400.webp" aria-label="Enlarge photo: A wedding breakfast table with various dishes including smoked salmon, bagels, vegetables, bread, flowers, candles, and a cake that says &quot;Charlotte &amp; Cashe.&quot;"><img src="img/g20-600.webp" width="600" height="450" alt="A wedding breakfast table with various dishes including smoked salmon, bagels, vegetables, bread, flowers, candles, and a cake that says &quot;Charlotte &amp; Cashe.&quot;" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g21-1400.webp" aria-label="Enlarge photo: A modern kitchen dining table set with various dishes including fresh greens, rice, lime slices, and bowls of ingredients ready for meal preparation"><img src="img/g21-600.webp" width="600" height="800" alt="A modern kitchen dining table set with various dishes including fresh greens, rice, lime slices, and bowls of ingredients ready for meal preparation" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g22-1400.webp" aria-label="Enlarge photo: A wooden table displays fresh ingredients arranged in bowls—chopped asparagus, scallions, tofu cubes, lemons, limes, cilantro, and celery—ready for cooking"><img src="img/g22-600.webp" width="600" height="600" alt="A wooden table displays fresh ingredients arranged in bowls—chopped asparagus, scallions, tofu cubes, lemons, limes, cilantro, and celery—ready for cooking" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g23-1400.webp" aria-label="Enlarge photo: A colorful salad bowl with shredded chicken, tomatoes, cucumbers, black olives, and quinoa"><img src="img/g23-600.webp" width="600" height="1066" alt="A colorful salad bowl with shredded chicken, tomatoes, cucumbers, black olives, and quinoa" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g24-1400.webp" aria-label="Enlarge photo: A glass jar filled with vibrant green juice sits on a wooden surface, surrounded by ingredients like ginger, red berries, and leafy greens—suggesting a fresh, homemade healthy drink"><img src="img/g24-600.webp" width="600" height="600" alt="A glass jar filled with vibrant green juice sits on a wooden surface, surrounded by ingredients like ginger, red berries, and leafy greens—suggesting a fresh, homemade healthy drink" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g25-1400.webp" aria-label="Enlarge photo: A wooden table displays fresh farmers market vegetables including red peppers, carrots, tomatoes, onions, zucchini, cilantro, green onions, and broccoli with text overlay comparing their taste to grocery store produce"><img src="img/g25-600.webp" width="600" height="1066" alt="A wooden table displays fresh farmers market vegetables including red peppers, carrots, tomatoes, onions, zucchini, cilantro, green onions, and broccoli with text overlay comparing their taste to grocery store produce" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g26-1400.webp" aria-label="Enlarge photo: A close-up photo of several freshly baked almond flour bagels coated with everything seasoning, presented on a white plate"><img src="img/g26-600.webp" width="600" height="796" alt="A close-up photo of several freshly baked almond flour bagels coated with everything seasoning, presented on a white plate" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g27-1400.webp" aria-label="Enlarge photo: Fresh salads &amp; dressing on a wooden table from consciouscooking.net"><img src="img/g27-600.webp" width="600" height="1066" alt="Fresh salads &amp; dressing on a wooden table from consciouscooking.net" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g28-1400.webp" aria-label="Enlarge photo: This is not a food/dish/person or scene—it’s a glass jar filled with teal-colored liquid, sealed with a metal lid, resting on a wooden surface with greenery blurred in the background"><img src="img/g28-600.webp" width="600" height="1066" alt="This is not a food/dish/person or scene—it’s a glass jar filled with teal-colored liquid, sealed with a metal lid, resting on a wooden surface with greenery blurred in the background" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g29-1400.webp" aria-label="Enlarge photo: A cheese board on a white platter with 6 different cheeses and a knife to cut the hard cheeses into slices"><img src="img/g29-600.webp" width="600" height="800" alt="A cheese board on a white platter with 6 different cheeses and a knife to cut the hard cheeses into slices" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g30-1400.webp" aria-label="Enlarge photo: A vibrant green celery juice in a wine glass with a straw, surrounded by fresh celery leaves and stalks on a wooden board"><img src="img/g30-600.webp" width="600" height="800" alt="A vibrant green celery juice in a wine glass with a straw, surrounded by fresh celery leaves and stalks on a wooden board" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g31-1400.webp" aria-label="Enlarge photo: A baked lasagna dish with melted cheese on top in a glass baking dish"><img src="img/g31-600.webp" width="600" height="1066" alt="A baked lasagna dish with melted cheese on top in a glass baking dish" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g32-1400.webp" aria-label="Enlarge photo: Four bowls of prepared food sit on a wooden table: chopped asparagus, green onions, small dumplings, and a citrus-and-herb mix"><img src="img/g32-600.webp" width="600" height="600" alt="Four bowls of prepared food sit on a wooden table: chopped asparagus, green onions, small dumplings, and a citrus-and-herb mix" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g33-1400.webp" aria-label="Enlarge photo: A close-up of four freshly made tacos with crispy shells, seasoned meat filling, and melted cheese on a wire rack"><img src="img/g33-600.webp" width="600" height="800" alt="A close-up of four freshly made tacos with crispy shells, seasoned meat filling, and melted cheese on a wire rack" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g34-1400.webp" aria-label="Enlarge photo: Photo showing grilled cauliflower steaks on a wooden board with the text &quot;Cauliflower Steak&quot; overlaid"><img src="img/g34-600.webp" width="600" height="1066" alt="Photo showing grilled cauliflower steaks on a wooden board with the text &quot;Cauliflower Steak&quot; overlaid" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g35-1400.webp" aria-label="Enlarge photo: A pile of fresh peaches at a market stall with a sign reading “Oh! We’re SOOO GOOD!” and text overlay saying “Making Peach &amp; Burrata Salad” above"><img src="img/g35-600.webp" width="600" height="1066" alt="A pile of fresh peaches at a market stall with a sign reading “Oh! We’re SOOO GOOD!” and text overlay saying “Making Peach &amp; Burrata Salad” above" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g36-1400.webp" aria-label="Enlarge photo: A platter of black caviar served on ice with lemon wedges and various toppings like sour cream, chopped onions, green garnishes, and capers"><img src="img/g36-600.webp" width="600" height="800" alt="A platter of black caviar served on ice with lemon wedges and various toppings like sour cream, chopped onions, green garnishes, and capers" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g37-1400.webp" aria-label="Enlarge photo: A plate of golden-blueberry pancakes topped with fresh blueberries, served on a colorful blue-and-green patterned dish"><img src="img/g37-600.webp" width="600" height="750" alt="A plate of golden-blueberry pancakes topped with fresh blueberries, served on a colorful blue-and-green patterned dish" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g38-1400.webp" aria-label="Enlarge photo: A vibrant table setting featuring an array of colorful dishes including salad, vegetables, hummus, bread, and a hearty main course with rice and stew-like contents"><img src="img/g38-600.webp" width="600" height="800" alt="A vibrant table setting featuring an array of colorful dishes including salad, vegetables, hummus, bread, and a hearty main course with rice and stew-like contents" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g39-1400.webp" aria-label="Enlarge photo: A metal muffin tin filled with chocolate batter in paper liners, ready to bake"><img src="img/g39-600.webp" width="600" height="750" alt="A metal muffin tin filled with chocolate batter in paper liners, ready to bake" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g40-1400.webp" aria-label="Enlarge photo: A plate of sliced green apples and pink grapefruit on a floral-patterned dish, resting on a wooden surface"><img src="img/g40-600.webp" width="600" height="750" alt="A plate of sliced green apples and pink grapefruit on a floral-patterned dish, resting on a wooden surface" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g41-1400.webp" aria-label="Enlarge photo: A jar filled with yellow liquid labeled “Positivity,” sitting on a dark countertop next to a glowing white candle"><img src="img/g41-600.webp" width="600" height="600" alt="A jar filled with yellow liquid labeled “Positivity,” sitting on a dark countertop next to a glowing white candle" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g42-1400.webp" aria-label="Enlarge photo: A table setting with bowls of fresh herbs, chopped scallions, lime wedges, and crab bisque arranged on a woven placemat, suggesting ingredients for an assembled dish like seafood gumbo or ceviche"><img src="img/g42-600.webp" width="600" height="800" alt="A table setting with bowls of fresh herbs, chopped scallions, lime wedges, and crab bisque arranged on a woven placemat, suggesting ingredients for an assembled dish like seafood gumbo or ceviche" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g43-1400.webp" aria-label="Enlarge photo: A container of homemade sesame-crusted crackers on a granite countertop, ready to be enjoyed as a snack or appetizer"><img src="img/g43-600.webp" width="600" height="800" alt="A container of homemade sesame-crusted crackers on a granite countertop, ready to be enjoyed as a snack or appetizer" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g44-1400.webp" aria-label="Enlarge photo: A close-up of a homemade chocolate fudge bar with sea salt flakes, featuring a chewy cookie dough base studded with chocolate chips and a smooth dark chocolate top layer"><img src="img/g44-600.webp" width="600" height="748" alt="A close-up of a homemade chocolate fudge bar with sea salt flakes, featuring a chewy cookie dough base studded with chocolate chips and a smooth dark chocolate top layer" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g45-1400.webp" aria-label="Enlarge photo: A glass of orange anti-inflammatory smoothie on a wooden table, with “Anti-Inflammatory” and vegetable emojis above and “@conscious.cooking.joni” below"><img src="img/g45-600.webp" width="600" height="1066" alt="A glass of orange anti-inflammatory smoothie on a wooden table, with “Anti-Inflammatory” and vegetable emojis above and “@conscious.cooking.joni” below" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g46-1400.webp" aria-label="Enlarge photo: A close-up of fresh caesar salad with shredded lettuce, radish slices, and shaved parmesan cheese"><img src="img/g46-600.webp" width="600" height="750" alt="A close-up of fresh caesar salad with shredded lettuce, radish slices, and shaved parmesan cheese" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g47-1400.webp" aria-label="Enlarge photo: A black tabletop set with plates and bowls that have Asian art printed on them"><img src="img/g47-600.webp" width="600" height="800" alt="A black tabletop set with plates and bowls that have Asian art printed on them" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g48-1400.webp" aria-label="Enlarge photo: A halved cherry tomato sliced to resemble a tree with visible seeds as leaves and central vein as trunk"><img src="img/g48-600.webp" width="600" height="579" alt="A halved cherry tomato sliced to resemble a tree with visible seeds as leaves and central vein as trunk" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g49-1400.webp" aria-label="Enlarge photo: A wooden bowl filled with fresh green apples"><img src="img/g49-600.webp" width="600" height="800" alt="A wooden bowl filled with fresh green apples" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g50-1400.webp" aria-label="Enlarge photo: A close-up of plant-based nachos topped with red onions, shredded cheese, and crumbled tofu on tortilla chips"><img src="img/g50-600.webp" width="600" height="1066" alt="A close-up of plant-based nachos topped with red onions, shredded cheese, and crumbled tofu on tortilla chips" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g51-1400.webp" aria-label="Enlarge photo: A floral-patterned plate piled with square, herb-speckled crackers"><img src="img/g51-600.webp" width="600" height="750" alt="A floral-patterned plate piled with square, herb-speckled crackers" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g52-1400.webp" aria-label="Enlarge photo: A roasted vegetable medley of Brussels sprouts, red potatoes, squash, and parsnips seasoned with spices in a ceramic baking dish"><img src="img/g52-600.webp" width="600" height="600" alt="A roasted vegetable medley of Brussels sprouts, red potatoes, squash, and parsnips seasoned with spices in a ceramic baking dish" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g53-1400.webp" aria-label="Enlarge photo: Seven chocolate-frosted peanut butter Rice Krispie treats cooling on a wire rack"><img src="img/g53-600.webp" width="600" height="750" alt="Seven chocolate-frosted peanut butter Rice Krispie treats cooling on a wire rack" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g54-1400.webp" aria-label="Enlarge photo: A beautifully set dining table with individual bowls of fresh herbs, green onions, limes, and soup ready for serving alongside clean white dishes and red napkins"><img src="img/g54-600.webp" width="600" height="600" alt="A beautifully set dining table with individual bowls of fresh herbs, green onions, limes, and soup ready for serving alongside clean white dishes and red napkins" loading="lazy" decoding="async"></button></li><li data-more hidden><button class="g" data-full="img/g55-1400.webp" aria-label="Enlarge photo: A loaf of freshly sliced sourdough bread on a wooden board with a knife nearby, bathed in soft natural light near a window"><img src="img/g55-600.webp" width="600" height="750" alt="A loaf of freshly sliced sourdough bread on a wooden board with a knife nearby, bathed in soft natural light near a window" loading="lazy" decoding="async"></button></li>
+    </ul>
+    <div class="more"><button class="btn btn-ghost" id="more">Show 43 more photos</button></div>
+  </div>
+</section>
+
+<section id="contact" aria-labelledby="contact-title">
+  <div class="wrap split">
+    <div class="contact-card reveal">
+      <p class="eyebrow">Contact Joni</p>
+      <h2 id="contact-title">Let’s talk about your goals</h2>
+      <p>Please contact Joni if you have any questions or want to schedule your free 15 minute consultation.</p>
+      <ul class="contact-list">
+        <li><a href="mailto:consciouscookingjoni@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg>consciouscookingjoni@gmail.com</a></li>
+        <li><a href="tel:+19493065548"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h4l2 5-2.5 1.5a11 11 0 0 0 5 5L16 12l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 4 5a2 2 0 0 1 2-2Z"/></svg>949-306-5548</a></li>
+        <li><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>Los Angeles, CA</span></li>
+      </ul>
+      <a class="btn btn-primary" href="mailto:consciouscookingjoni@gmail.com?subject=Free%20consultation%20request">Book a free consultation</a>
+      <div class="socials"><a href="https://www.instagram.com/conscious.cooking.joni/" rel="noopener" aria-label="Conscious Cooking on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></svg></a><a href="https://www.facebook.com/profile.php?id=100046028185969" rel="noopener" aria-label="Conscious Cooking on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8Z"/></svg></a></div>
+    </div>
+    <div class="media reveal"><img class="" src="img/joni-contact-800.webp" srcset="img/joni-contact-800.webp 800w, img/joni-contact-1600.webp 1600w" sizes="(max-width:820px) 100vw, 540px" width="1600" height="893" alt="Chef Joni at an outdoor vegetable market" loading="lazy" decoding="async"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="tag">Conscious Cooking · EAT well. LIVE well. LOVE well.</span>
+    <span>© <span id="yr">2026</span> Joni Cushman. All rights reserved. Los Angeles, CA</span>
+  </div>
+</footer>
+
+<dialog id="lb" aria-label="Photo"><form method="dialog"><button>Close ✕</button></form><img alt=""></dialog>
+<script>
+(()=>{
+const top=document.getElementById('top'),btn=top.querySelector('.menu-btn');
+btn.addEventListener('click',()=>{const o=top.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
+top.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>{top.classList.remove('open');btn.setAttribute('aria-expanded',false)}));
+addEventListener('scroll',()=>top.classList.toggle('scrolled',scrollY>8),{passive:true});
+document.getElementById('yr').textContent=new Date().getFullYear();
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'}):null;
+document.querySelectorAll('.reveal').forEach(el=>io?io.observe(el):el.classList.add('in'));
+const lb=document.getElementById('lb'),li=lb.querySelector('img');
+document.querySelectorAll('.g').forEach(b=>b.addEventListener('click',()=>{li.src=b.dataset.full;li.alt=b.querySelector('img').alt;lb.showModal?lb.showModal():window.open(b.dataset.full)}));
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+const m=document.getElementById('more');
+if(m)m.addEventListener('click',()=>{document.querySelectorAll('[data-more]').forEach(x=>x.hidden=false);m.parentNode.remove()});
+})();
+</script>
+</body>
+</html>
